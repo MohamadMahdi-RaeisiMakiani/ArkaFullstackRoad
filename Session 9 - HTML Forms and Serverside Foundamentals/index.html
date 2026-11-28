@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms</title>
+    <style>
+        .form-box{
+            border: 1px solid #000;
+            width: 20rem;
+            padding: 1rem;
+        }
+        h3{
+            border: 1px solid #000;
+            text-align: center;
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-box">
+    <h3>GET Request</h3>
+    <form action="http://127.0.0.1:8000/welcomepage/" method="GET">
+        <label for="username">Enter your Username:</label>
+        <br />
+        <input type="text" name="username">
+        <input type="submit">
+    </form>
+    </div>
+    <br />
+    <div class="form-box">
+    <h3>POST Request</h3>
+    <form action="http://127.0.0.1:8000/goodbyepage/" method="POST">
+        <label for="username">Enter your Name:</label>
+        <br />
+        <input type="text" name="nameof">
+        <input type="submit">
+    </form>
+    </div>
+</body>
+</html>
