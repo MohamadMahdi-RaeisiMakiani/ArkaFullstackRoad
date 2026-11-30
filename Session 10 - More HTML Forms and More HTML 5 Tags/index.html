@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms 2</title>
+</head>
+<body>
+    <form action="http:localhost:8000/" method="get">
+        <fieldset>
+        <legend>User FORM</legend>
+        <label for="username-inp">Username:</label>
+        <input type="text" placeholder="info@mail.com" id="username-inp" name="be-username" maxlength="10" required>
+        <br />
+        <label for="date-inp">Select Date:</label>
+        <input type="datetime-local" id="date-inp" name="date-user">
+        <br />
+        <label for="num-inp">Enter your Age:</label>
+        <input type="number" id="num-inp">
+        <br />
+        <label for="pass-inp">Enter Your Password:</label>
+        <input type="password" id="pass-inp" name="addr-usera">
+        <br />
+        <label for="radio-inp">Harry Potter</label>
+        <input type="radio" id="radio-inp" name="English-Books" value="Harry Potter">
+        <label for="radio-inp2">Dark Knight</label>
+        <input type="radio" id="radio-inp2" name="English-Books" value="Dark Knight" checked>
+        <label for="radio-inp3">SpiderMan</label>
+        <input type="radio" id="radio-inp3" name="English-Books" value="SpiderMan">
+        <label for="radio-inp4">Atomic Habbits</label>
+        <input type="radio" id="radio-inp4" name="English-Books" value="Atomic Habbits">
+        <br />
+        <label for="time-inp">Select Time:</label>
+        <input type="time" id="time-inp">
+        <br />
+        <label for="checkbox-inp">Select Book:</label>
+        <input type="checkbox" id="checkbox-inp" value="Book 1">
+        <input type="checkbox" id="checkbox-inp2" value="Book 1">
+        <br />
+        <label for="color-inp">Select Color:</label>
+        <input type="color" id="color-inp">
+        <br />
+        <label for="phone-inp">Enter Phone number:</label>
+        <input type="tel" id="phone-inp">
+        <br />
+        <label for="u-adress">Enter Your Address:</label>
+        <textarea name="user-adress" id="u-adress">Text</textarea>
+        <br />
+        <input type="search">
+        <br />
+        <input type="file">
+        <br />
+        <input type="email">
+        <br />
+        <input type="url">
+        <br />
+        <input type="date" id="date-inp" name="date-user2">
+        <br />
+        <input type="week" id="date-inp" name="week-user2">
+        <br />
+        <input type="month" id="date-inp" name="month-user2">
+        <br />
+        <input type="range">
+        <br />
+        <input type="reset" id="reset-btn">
+        <input type="submit">
+        <input type="button" value="Second Button">
+        <input type="email">
+        <button>3rd Button</button>
+        </fieldset>
+    </form>
+</body>
+</html>

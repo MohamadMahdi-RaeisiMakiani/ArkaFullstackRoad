@@ -1,0 +1,44 @@
+Form / Sending data to backend
+    -method
+    -action
+filedset
+legend
+input / Getting User Inputs
+    -type
+        +text
+        +password
+        +email
+        +url
+        +checkbox
+        +radio (Same name attribute for more radio buttons)
+        +button
+        +submit
+        +reset
+        +color
+        +date
+        +datetime-local
+        +week
+        +month
+        +time
+        +number
+        +tel
+        +file
+        +range
+        +search
+    -name
+    -value
+    -maxlength
+    -placeholder
+    -required
+    -checked
+
+audio
+    -src
+    -type [aduio/mp3 - audio/mpeg - audio/ogg - audio/wav - video/mp4 - video/wav - video/avi]
+    -loop
+    -controls
+    -muted
+    -autoplay
+video
+marquee
+iframe

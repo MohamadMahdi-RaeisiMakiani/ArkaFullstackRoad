@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <style>
+        body{
+            background-image: linear-gradient(black, white);
+            background-image: url("pic1.png");
+            background-size: cover;
+            /* opacity: 0.4;
+            background-size: cover;
+            background-repeat: no-repeat;
+            filter:alpha(opacity=40);
+            opacity: 0.4; */
+        }
+        .container{
+            margin: 10rem auto;
+            padding: 1rem;
+            width: 20rem;
+            height: 20rem;
+            background-color: #f0e5ed80;
+            border: 1px solid #000;
+            border-radius: 1rem;
+        }
+        footer, .main-bottom, .main-top, h1{
+            text-align: center;
+        }
+        .forg-pass{
+            float: right;
+        }
+        .user-inputs{
+            border-radius: 1rem;
+            padding: 0.5rem 2rem;
+        }
+        .form-sub{
+            border-radius: 1rem;
+            padding: 0.5rem 6rem;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Login</h1>
+        </header>
+        <main>
+            <section class="main-top">
+                <input type="text" placeholder="Enter your Username" class="user-inputs">
+                <br />
+                <br />
+                <input type="password" placeholder="Enter your Password" class="user-inputs">
+            </section>
+            <section class="main-middle">
+                <br />
+                <input type="checkbox">
+                <label for="Remember me">Remember me</label>
+                <a href="#" class="forg-pass">Forget password?</a>
+            </section>
+            <section class="main-bottom">
+                <br />
+                <input type="submit" class="form-sub">
+            </section>
+        </main>
+        <footer>
+            <p>Don't have an account? <span><a href="#">Register</a></span></p>
+        </footer>
+    </div>
+</body>
+</html>
