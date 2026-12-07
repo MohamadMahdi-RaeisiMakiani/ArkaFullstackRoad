@@ -1,0 +1,29 @@
+.paragraph{
+    color: blueviolet;
+    font-size: 2rem;
+    font-family: monospace;
+}
+.target{
+    color: green;
+}
+.target:hover{
+    color: green;
+    background-color: blue;
+}
+#last-paragraph{
+    color: yellowgreen;
+}
+div{
+    background-color: red;
+}
+body{
+    background-color: violet;
+}
+
+.size-boxing{
+    font-size: 50px;
+}
+.using-text{
+    font-size: 2em;
+    border: 1rem solid #ff0000;
+}

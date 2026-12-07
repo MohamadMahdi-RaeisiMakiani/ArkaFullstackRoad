@@ -1,0 +1,51 @@
+HTML => Main Structure of the web page.
+CSS => Cascading Style Sheet -> Styling the web page
+
+1) Inline CSS
+2) External File
+3) style tag
+
+CSS:
+
+1994 => CSS First Step Planning
+1996 => CSS 1
+1998 => CSS 2
+2004 => CSS 2.1
+2011 => CSS 3 + selectors, ...
+2012 => CSS 3 + media queries
+2017 => CSS 3 + UI
+
+selector
+Attribute (Property)
+Value
+
+color => Using different ways (Hex, RGB, Name)
+background-color
+font-size => Using different units (px , em , rem , pt , % , small , smaller , large , larger)
+font-family
+dispaly => inline , block , inline-block , none
+width
+height
+margin
+padding
+font-weight
+
+Box Model
+
+Content
+Padding (left-right-top-bottom)
+Margin (left-right-top-bottom)
+
+Positioning
+Float
+Table
+Flexbox
+Grid
+
+position
+=========
+static
+relative
+absolute
+sticky
+fixed
